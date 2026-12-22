@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#101018">
+<title>Arena Fighter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" width="800" height="400"></canvas>
+
+  <div id="topbar">
+    <button class="tb" id="btnSwap">Swap</button>
+    <button class="tb" id="btnRestart">Restart</button>
+    <button class="tb" id="btnDebug">Hitboxes</button>
+  </div>
+
+  <div id="hud">
+    <div id="hudName">Knight</div>
+    <div class="bar"><div id="hpFill"></div></div>
+    <div class="bar sp"><div id="spFill"></div></div>
+    <div id="hudInfo">Wave 1 · Score 0</div>
+  </div>
+
+  <div id="pad-left">
+    <button class="pb" data-key="left">◀</button>
+    <button class="pb" data-key="right">▶</button>
+  </div>
+  <div id="pad-right">
+    <button class="pb sm" data-key="block">Block</button>
+    <button class="pb sm" data-key="special">Spec</button>
+    <button class="pb" data-key="attack">Atk</button>
+    <button class="pb" data-key="jump">Jump</button>
+  </div>
+
+  <div id="rotate">Rotate phone to landscape for best play</div>
+  <div id="gameover" hidden>
+    <h1>GAME OVER</h1>
+    <p id="goText"></p>
+    <p>Tap to restart</p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
